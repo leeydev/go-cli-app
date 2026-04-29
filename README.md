@@ -1,3 +1,6 @@
+![GitHub](https://img.shields.io/github/license/leeydev/go-cli-app)
+![Version](https://img.shields.io/github/package-json/v/leeydev/go-cli-app)
+
 # go-cli-app
 
 Professional CLI Application built with Go.
